@@ -19,3 +19,5 @@ Begin with `01_variables.md` and work through the numbered notes in order. Each 
 13. [Abstraction and putting OOP together](13_abstraction_and_review.md)
 
 For a deeper intermediate-level treatment of the same progression, read [INTERMEDIATE_GUIDE.md](INTERMEDIATE_GUIDE.md). The `examples/` folder contains standalone programs; for instance, compile from this directory with `g++ -std=c++17 -Wall -Wextra -pedantic examples/05_classes.cpp -o classes` and run `./classes` (macOS/Linux) or `classes.exe` (Windows).
+
+For a staged low-latency trading systems exercise, see the [C++ HFT learning project](hft/README.md). It starts with an offline order book and market-data replay; it does not connect to a live exchange.
